@@ -1,0 +1,1 @@
+Welcome to the NDL-VuFind wiki!
