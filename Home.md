@@ -1,4 +1,4 @@
-This is the VuFind of the NDL Project.
+This is the VuFind of the NDL Project. See http://www.kdk.fi/en/public-interface for more information on the aims of the project.
 
 ## Miscellaneous notes
 * Coding standard for our own development is Zend in anticipation of VuFind 2.0 (http://framework.zend.com/manual/en/coding-standard.coding-style.html). 
