@@ -112,3 +112,7 @@ Install RPM's
 
     ln -s /usr/lib/oracle/11.2/client64 /usr/lib/oracle/11.2/client
     ln -s /usr/include/oracle/11.2/client64  /usr/include/oracle/11.2/client
+
+To make sure sending mail will work, set SELinux to let httpd use sendmail:
+
+    setsebool -P httpd_can_sendmail 1
