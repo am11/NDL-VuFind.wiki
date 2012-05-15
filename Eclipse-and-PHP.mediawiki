@@ -7,7 +7,7 @@ To configure Eclipse and create a new workspace and project:
 * Select PHP -> PHP Project
 * Give the project a name, such as VuFind
 * Select "Create project at existing location" and select the local source directory
-* Don't check "Enable JavaScript support for this project" (build would fail)
+* Check "Enable JavaScript support for this project"
 * When the project is done, edit project properties (Project -> Properties)
 ** Text file encoding: UTF-8 
 ** New text file line delimiter: Unix
