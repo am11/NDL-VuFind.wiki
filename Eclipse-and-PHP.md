@@ -15,10 +15,12 @@ To configure Eclipse and create a new workspace and project:
         * New text file line delimiter: Unix
     * Builders:
         * Uncheck JavaScript Validator
-* Edit also Eclipse preferences and check "Insert spaces for tabs" in General -> Editors -> Text Editors
-* In General -> Keys, change Find Next to Cmd/Ctrl+G and Find Previous to Cmd/Ctrl+Shift+G
-* In PHP -> Code Style -> Formatter, set 
-    * Tab policy: Spaces
-    * Indentation size: 4
-    * Default indentation for wrapped lines: 1
-    * Default indentation for array initializers: 1
+* Edit also Eclipse preferences
+    * In General -> Editors -> Text Editors, check "Insert spaces for tabs"
+    * In General -> Keys, change Find Next to Cmd/Ctrl+G and Find Previous to Cmd/Ctrl+Shift+G
+    * General -> Workspace, check "Refresh using native hooks or polling" to avoid constant messages about the files being out of sync
+    * In PHP -> Code Style -> Formatter, set 
+        * Tab policy: Spaces
+        * Indentation size: 4
+        * Default indentation for wrapped lines: 1
+        * Default indentation for array initializers: 1
