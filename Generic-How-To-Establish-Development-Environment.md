@@ -1,7 +1,7 @@
 # Establishing a Development Environment
 Here are some generic instructions on how to establish a usable development environment for VuFind.
 
-* PDO_OCI or OCI8 are only needed for Oracle connection to Voyager and slightly painful to install.
+* PDO_OCI or OCI8 are only needed for Oracle connection to Voyager and slightly painful (or impossible, depending on the OS) to install.
 * Install Apache, MySQL (or Postgresql) and PHP. XAMPP or MAMP are viable alternatives, and on Windows you can also follow instructions at http://vufind.org/wiki/installation_windows. Note also that apart from the configuration files, the installation instructions at http://vufind.org/wiki/installation should apply.
     * on Debian, you might want to install php5 before apache2 to help apt-get in choosing the right dependencies -Jb
 * Check out VuFind from GitHub
