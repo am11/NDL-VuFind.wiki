@@ -1,7 +1,6 @@
 It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the paths need to be updated accordingly (config.local.ini, vufind.sh, httpd_vufind.conf).
 
-* Install Xcode from Apple Store (if you have Lion)
-Go to Xcode Preferences > Downloads; install Command Line Tools
+* Install Xcode from Apple Store (if you have Lion), Go to Xcode Preferences > Downloads; install Command Line Tools
 * Install MacPorts (http://http://www.macports.org/)
 * Install wget: `sudo port install wget`
 * In MAMP the PEAR conf file is broken, so delete it:
