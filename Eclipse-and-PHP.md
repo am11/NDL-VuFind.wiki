@@ -24,3 +24,7 @@ To configure Eclipse and create a new workspace and project:
         * Indentation size: 4
         * Default indentation for wrapped lines: 1
         * Default indentation for array initializers: 1
+    * In JavaScript -> Code Style -> Formatter, edit the default profile, give it a new name and set
+        * Tab policy: Spaces only
+        * Indentation size: 4
+        * Tab size: 4
