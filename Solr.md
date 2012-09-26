@@ -1,7 +1,13 @@
+## Solr Setup
+
+For spatial search with polygons to work properly, JTS library is needed in Solr. Download from: <http://sourceforge.net/projects/jts-topo-suite/files/latest/download?source=files>. Files needed are jts and jts-io in lib directory.
+
+## Solr Management
+
 To delete the whole index:
 
 1. Stop Solr (vufind.sh stop)
-2. Delete all directories except conf from solr/biblio (make sure to delete the directories, not just their content)
+2. Delete all directories except conf from solr/biblio (make sure to delete the directories, not just their contents)
 3. Start Solr
 
 
