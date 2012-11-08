@@ -21,7 +21,7 @@ To configure Eclipse and create a new workspace and project:
     * In General -> Editors -> Text Editors, check "Insert spaces for tabs"
     * In General -> Keys, change Find Next to Cmd/Ctrl+G and Find Previous to Cmd/Ctrl+Shift+G
     * General -> Workspace:
-        * check "Refresh using native hooks or polling" to avoid constant messages about the files being out of sync
+        * Check "Refresh using native hooks or polling" to avoid constant messages about the files being out of sync
         * Text file encoding: UTF-8
         * New text file line delimiter: Unix
     * In PHP -> Code Style -> Formatter, set 
