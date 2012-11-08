@@ -1,8 +1,10 @@
+# Basic Configuration
+
 To configure Eclipse and create a new workspace and project:
 
-* Install Eclipse Indigo (IDE for Java Developers)
+* Install Eclipse Juno (IDE for Java Developers or such)
 * Create a new workspace somewhere (such as Documents/vufind_workspace)
-* Go to Help -> Add New Software and select Indigo repository
+* Go to Help -> Add New Software and select Juno repository
 * Install Programming Languages -> PHP Development Tools
 * Create a new project (File -> New -> Project)
 * Select PHP -> PHP Project
@@ -18,7 +20,10 @@ To configure Eclipse and create a new workspace and project:
 * Edit also Eclipse preferences
     * In General -> Editors -> Text Editors, check "Insert spaces for tabs"
     * In General -> Keys, change Find Next to Cmd/Ctrl+G and Find Previous to Cmd/Ctrl+Shift+G
-    * General -> Workspace, check "Refresh using native hooks or polling" to avoid constant messages about the files being out of sync
+    * General -> Workspace:
+        * check "Refresh using native hooks or polling" to avoid constant messages about the files being out of sync
+        * Text file encoding: UTF-8
+        * New text file line delimiter: Unix
     * In PHP -> Code Style -> Formatter, set 
         * Tab policy: Spaces
         * Indentation size: 4
@@ -28,3 +33,27 @@ To configure Eclipse and create a new workspace and project:
         * Tab policy: Spaces only
         * Indentation size: 4
         * Tab size: 4
+
+# CodeSniffer
+
+CodeSniffer can be used to report any problems in the source, including code style checking.
+
+* Install PHP_CodeSniffer:
+
+            pear install PHP_CodeSniffer
+
+* Add CodeSniffer to Eclipse ([full instructions](http://www.phpsrc.org/projects/pti/wiki/Installation)):
+    * Help -> Install New Software
+    * Add... 
+    * PHP Integration Tools, http://www.phpsrc.org/eclipse/pti/
+    * Select all options (Core, Libraries, Tools) and install
+    * Restart Eclipse
+    * Go to Preferences -> PHP Tools -> PHP CodeSniffer
+        * Add PHP Executable and point it to wherever your PHP installation is
+        * Select PEAR from standard list
+        * Set Standard Tab Width to 4
+        * Set Ignore Directories and Files to interface/cache,interface/compile,.git
+        * Close settings and let Eclipse build the project
+        * If JavaScript Validator outputs errors, go to Project -> Properties -> Builders and uncheck JavaScript validation
+        * Any problems with build can be seen on the Problems tab
+        * Check Build Automatically in Project menu so that files are checked automatically after being saved
