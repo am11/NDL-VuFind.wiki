@@ -1,6 +1,6 @@
 ## Solr Setup
 
-For spatial search with polygons to work properly, JTS library is needed in Solr. Download from: <http://sourceforge.net/projects/jts-topo-suite/files/latest/download?source=files>. Files needed are jts and jts-io in lib directory. Additionally perhaps needed new spatial4j library e.g. from <http://mvnrepository.com/artifact/com.spatial4j/spatial4j/0.3>?
+For spatial search with polygons to work properly, JTS library is needed in Solr. Download from: <http://sourceforge.net/projects/jts-topo-suite/files/latest/download?source=files>. Files needed are jts and jts-io in jetty lib directory. Additionally perhaps needed new spatial4j library e.g. from <http://mvnrepository.com/artifact/com.spatial4j/spatial4j/0.3>?
 
 ## Solr Management
 
