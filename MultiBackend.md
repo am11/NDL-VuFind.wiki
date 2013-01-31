@@ -15,14 +15,27 @@ Sample config.ini:
     holds_mode     = driver
 
     [Authentication]
-    method         = ISL
+    method         = ILS
     
 Sample MultiBackend.ini for three ILS's:
 
     [General]
+    ; Driver used by default if the source cannot be determined
     defaultDriver = jykdok
+    ; Driver used by default in login
+    defaultLoginDriver = jykdok
 
-    [Drivers]
-    jykdok = VoyagerRestful
-    fennica = Voyager
-    vaski = AxiellWebServices
+    ; Backends
+
+    [jykdok]
+    ; Driver class
+    driver = 'VoyagerRestful'
+    ; Whether this backend can be used for user login 
+    login = true
+
+    [fenno]
+    driver = 'VoyagerRestful'
+    login = true
+
+    [vaski]
+    driver = AxiellWebServices
