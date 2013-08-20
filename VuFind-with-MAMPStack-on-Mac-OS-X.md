@@ -3,7 +3,7 @@
 Before starting with MAMPStack, retrieve the VuFind code to a directory of your choice. It does not need to be in the MAMPStack directory. 
 
 1. Download MAMPStack with PHP 5.3 or 5.4 from <http://bitnami.org/stack/mampstack>
-2. Install MAMPStack with the default settings. Note that MAMPStack is installed in Applications and there is manager-osx application for controlling the services. By default Apache will listen in http://127.0.0.1:8080/. Here it is assumed the installation directory is mampstack-5.3.15-0.
+2. Install MAMPStack with the default settings. Note that MAMPStack is installed in Applications and there is manager-osx application for controlling the services. By default Apache will listen in http://127.0.0.1:8080/. Here it is assumed the installation directory is mampstack-*.
 3. Copy httpd-vufind.conf from VuFind main directory to /Applications/mampstack-5.3.15-0/apache2/conf/extra
 4. Modify the paths in httpd-vufind.conf to point to the VuFind installation directory.
 5. If using a recent Apache version with mod_authz_core, add the following line to httpd-vufind.conf after the "AllowOverride All" line to avoid being blocked from the service:
