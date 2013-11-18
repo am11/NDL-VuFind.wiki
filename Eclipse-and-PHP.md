@@ -24,12 +24,13 @@ To configure Eclipse and create a new workspace and project:
         * Check "Refresh using native hooks or polling" to avoid constant messages about the files being out of sync
         * Text file encoding: UTF-8
         * New text file line delimiter: Unix
-    * In PHP -> Code Style -> Formatter, set 
+    * In PHP -> Code Style -> Formatter, copy the default profile to a new one and set 
         * Tab policy: Spaces
         * Indentation size: 4
         * Default indentation for wrapped lines: 1
         * Default indentation for array initializers: 1
-    * In JavaScript -> Code Style -> Formatter, edit the default profile, give it a new name and set
+        * Uncheck Indent - Statements within 'switch' body
+    * In JavaScript -> Code Style -> Formatter, copy the default profile to a new one and set
         * Tab policy: Spaces only
         * Indentation size: 4
         * Tab size: 4
