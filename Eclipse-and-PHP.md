@@ -35,6 +35,9 @@ To configure Eclipse and create a new workspace and project:
         * Indentation size: 4
         * Tab size: 4
 
+
+**Note: If the autocompletion (content assist) doesn't work**, shut down Eclipse, remove all .db files from your workspace/.metadata/.plugins/org.eclipse.dltk.core.index.sql.h2, start Eclipse and rebuild the project.
+
 # CodeSniffer
 
 CodeSniffer can be used to report any problems in the source, including code style checking.
@@ -58,5 +61,3 @@ CodeSniffer can be used to report any problems in the source, including code sty
         * If JavaScript Validator outputs errors, go to Project -> Properties -> Builders and uncheck JavaScript validation
         * Any problems with build can be seen on the Problems tab
         * Check Build Automatically in Project menu so that files are checked automatically after being saved
-
-**Note: If the autocompletion (content assist) doesn't work**, shut down Eclipse, remove all .db files from your workspace/.metadata/.plugins/org.eclipse.dltk.core.index.sql.h2, start Eclipse and rebuild the project.
