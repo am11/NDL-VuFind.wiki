@@ -55,7 +55,7 @@ CodeSniffer can be used to report any problems in the source, including code sty
     * Go to Preferences -> PHP Tools -> PHP CodeSniffer
         * Add PHP Executable and point it to wherever your PHP installation is
         * Select PEAR from standard list
-        * Set Standard Tab Width to 4
+        * Set Standard Tab Width to 0
         * Set Ignore Directories and Files to interface/cache,interface/compile,.git
         * Close settings and let Eclipse build the project
         * If JavaScript Validator outputs errors, go to Project -> Properties -> Builders and uncheck JavaScript validation
