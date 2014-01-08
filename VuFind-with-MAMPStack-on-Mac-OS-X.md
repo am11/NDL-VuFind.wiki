@@ -56,7 +56,7 @@ Before starting with MAMPStack, retrieve the VuFind code to a directory of your 
        ln -s /usr/local/instantclient_11_2/libclntsh.dylib /usr/local/instantclient_11_2/libclntsh.so
               
 5. Run MAMPStack's use_mampstack script
-6. Enter the following commands to install oci8 support for PHP. When prompted for the installation of the instantclient use **instantclient,/usr/lib**
+6. Enter the following commands to install oci8 support for PHP:
 
         cd /tmp
         pecl download oci8
