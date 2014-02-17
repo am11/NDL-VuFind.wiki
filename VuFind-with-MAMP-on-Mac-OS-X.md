@@ -16,11 +16,11 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
 
 * In MAMP the PEAR conf file is broken, so delete it (change php path to the correct version as necessary):
 
-        rm /Applications/MAMP/bin/php/php5.4.19/conf/pear.conf
+        rm /Applications/MAMP/bin/php/php5.5.3/conf/pear.conf
        
 * To use pecl to install the requisite modules, use the following command in terminal to set the PATH properly (change php path to the correct version as necessary):
     
-        export PATH=/Applications/MAMP/Library/bin:/Applications/MAMP/bin/php/php5.4.19/bin:$PATH
+        export PATH=/Applications/MAMP/Library/bin:/Applications/MAMP/bin/php/php5.5.3/bin:$PATH
 
     * The first folder in the path above contains mysql related scripts
     * The second folder in the path should contain php/pear scripts you want to use
@@ -35,7 +35,7 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
  
         Include /Applications/MAMP/conf/apache/extra/httpd-vufind.conf
     
-* Done. You can now:
+* Done. The previous steps should allow you to successfully do the following:
     * Install VuFind
         * Start MySQL, Apache and PHP servers
             * Run application file MAMP in /Applications/MAMP/
