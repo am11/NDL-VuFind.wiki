@@ -36,5 +36,5 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
         Include /Applications/MAMP/conf/apache/extra/httpd-vufind.conf
     
 * Done. You can now:
-    * Run VuFind's installation script (install or install.bat)
+    * Run VuFind's installation script (file install in your VuFind folder)
     * Start Solr by running vufind.sh start (or vufind.bat start) unless you're using a central Solr instance 
