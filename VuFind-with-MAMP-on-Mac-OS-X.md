@@ -21,6 +21,9 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
 * To use pecl to install the requisite modules, use the following command in terminal to set the PATH properly (change php path to the correct version as necessary):
     
         export PATH=/Applications/MAMP/Library/bin:/Applications/MAMP/bin/php/php5.4.19/bin:$PATH
+
+    * The first folder in the path above contains mysql related scripts
+    * The second folder in the path should contain php/pear scripts you want to use
     
 * You probably also need to set the VUFIND_HOME:
 
