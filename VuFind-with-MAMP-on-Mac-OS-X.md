@@ -40,7 +40,9 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
         * Start MySQL, Apache and PHP servers
             * Run application file MAMP in /Applications/MAMP/
             * Click Start Servers in the dialog box that opens up
-        * Start Run VuFind's installation script (file install in your VuFind folder). 
+        * Start Run VuFind's installation script 
+            * File install in your VuFind folder
+            * command ./install
             * You need to give your mysql root password
             * Root password is probably "root", but can be found by clicking "Open start page" in the MAMP dialog 
     * Start Solr by running vufind.sh start (or vufind.bat start) unless you're using a central Solr instance 
