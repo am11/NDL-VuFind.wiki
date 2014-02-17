@@ -9,5 +9,5 @@ Here are some generic instructions on how to establish a usable development envi
 * Copy vufind.sh.sample to vufind.sh and edit paths as necessary
 * Run VuFind's installation script (install or install.bat)
     * Note: the install script contains also hard-coded VUFIND_HOME path in DEFAULT_VUFIND
-    * How does VuFind find MySQL and PEAR?
+    * How does VuFind find right MySQL and PEAR installations to modify?
 * Start Solr by running vufind.sh start (or vufind.bat start) unless you're using a central Solr instance 
