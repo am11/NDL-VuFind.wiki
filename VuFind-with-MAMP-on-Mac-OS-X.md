@@ -16,11 +16,11 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
 
 * In MAMP the PEAR conf file is broken, so delete it:
 
-        rm /Applications/MAMP/bin/php/php5.4.4/conf/pear.conf
+        rm /Applications/MAMP/bin/php/php5.4.19/conf/pear.conf
        
 * To use pecl to install the requisite modules, use the following command in terminal to set the PATH properly (change php path to the correct version as necessary):
     
-        export PATH=/Applications/MAMP/Library/bin:/Applications/MAMP/bin/php/php5.4.4/bin:$PATH
+        export PATH=/Applications/MAMP/Library/bin:/Applications/MAMP/bin/php/php5.4.19/bin:$PATH
     
 * You probably also need to set the VUFIND_HOME:
 
