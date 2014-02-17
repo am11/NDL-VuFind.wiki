@@ -14,7 +14,7 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
     
             sudo port install wget
 
-* In MAMP the PEAR conf file is broken, so delete it:
+* In MAMP the PEAR conf file is broken, so delete it (change php path to the correct version as necessary):
 
         rm /Applications/MAMP/bin/php/php5.4.19/conf/pear.conf
        
