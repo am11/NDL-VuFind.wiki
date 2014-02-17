@@ -7,7 +7,7 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
         Alias /vufind /Applications/MAMP/htdocs/vufind/web
         <Directory /Applications/MAMP/htdocs/vufind/web/>
 
-* There are different ways to install wget that's required by VuFind install script. Easiest is to download it from http://www.techtach.org/wget-prebuilt-binary-for-mac-osx-lion and put it in a folder that's in the path. The other is to use MacPorts:
+* There are different ways to install wget that's required to run the VuFind install script. Easiest is to download it from http://www.techtach.org/wget-prebuilt-binary-for-mac-osx-lion and put it in a folder that's in the path. The other is to use MacPorts:
     * Install Xcode from Apple Store (if you have Lion), Go to Xcode Preferences > Downloads; install Command Line Tools
     * Install MacPorts (http://http://www.macports.org/)
     * Install wget:
