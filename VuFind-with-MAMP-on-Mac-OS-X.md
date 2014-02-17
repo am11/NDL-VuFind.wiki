@@ -37,7 +37,7 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
     
 * Done. You can now:
     * Install VuFind
-        * Start MySQL, Apache and PHP
+        * Start MySQL, Apache and PHP servers
             * Run application file MAMP in /Applications/MAMP/
             * Click Start Servers in the dialog box that opens up
         * Start Run VuFind's installation script (file install in your VuFind folder). 
