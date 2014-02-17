@@ -1,6 +1,6 @@
 N.B. It's easier to use [MAMPStack](VuFind with MAMPStack on Mac OS X) than MAMP, especially if you need PHP 5.3.
 
-It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the paths need to be updated accordingly (config.local.ini, vufind.sh, httpd_vufind.conf).
+It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the paths need to be updated accordingly (config.local.ini, vufind.sh, httpd-vufind.conf).
 
 * There are different ways to install wget that's required by VuFind install script. Easiest is to download it from http://www.techtach.org/wget-prebuilt-binary-for-mac-osx-lion and put it in a folder that's in the path. The other is to use MacPorts:
     * Install Xcode from Apple Store (if you have Lion), Go to Xcode Preferences > Downloads; install Command Line Tools
