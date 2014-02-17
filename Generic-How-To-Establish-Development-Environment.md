@@ -8,6 +8,5 @@ Here are some generic instructions on how to establish a usable development envi
 * Copy web/conf/config.local.ini.sample to web/conf/config.local.ini and edit accordingly
 * Copy vufind.sh.sample to vufind.sh and edit paths as necessary
 * Run VuFind's installation script (install or install.bat)
-    * Note: the install script contains also hard-coded VUFIND_HOME path in DEFAULT_VUFIND
-    * How does VuFind find right MySQL and PEAR installations to modify?
+    * How does VuFind find right PEAR installation to modify?
 * Start Solr by running vufind.sh start (or vufind.bat start) unless you're using a central Solr instance 
