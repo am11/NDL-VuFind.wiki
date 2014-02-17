@@ -2,6 +2,11 @@ N.B. It's easier to use [MAMPStack](VuFind with MAMPStack on Mac OS X) than MAMP
 
 It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the paths need to be updated accordingly (config.local.ini, vufind.sh, httpd-vufind.conf).
 
+* For example, httpd-vufind.conf could look like this after modifying it:
+
+        Alias /vufind /Applications/MAMP/htdocs/vufind/web
+        <Directory /Applications/MAMP/htdocs/vufind/web/>
+
 * There are different ways to install wget that's required by VuFind install script. Easiest is to download it from http://www.techtach.org/wget-prebuilt-binary-for-mac-osx-lion and put it in a folder that's in the path. The other is to use MacPorts:
     * Install Xcode from Apple Store (if you have Lion), Go to Xcode Preferences > Downloads; install Command Line Tools
     * Install MacPorts (http://http://www.macports.org/)
@@ -21,10 +26,7 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
 
         export VUFIND_HOME=/Applications/MAMP/htdocs/vufind
     
-* Add httpd-vufind.conf from VuFind's base directory into /Applications/MAMP/conf/apache/extra and modify the paths in it to correspond to where you checked vufind to:
-
-        Alias /vufind /Applications/MAMP/htdocs/vufind/web
-        <Directory /Applications/MAMP/htdocs/vufind/web/>
+* Add httpd-vufind.conf from VuFind's base directory into /Applications/MAMP/conf/apache/extra
 
 * Insert a line to load the extra conf into /Applications/MAMP/conf/apache/httpd.conf:
  
