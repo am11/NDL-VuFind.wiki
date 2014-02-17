@@ -21,7 +21,7 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
 
         export VUFIND_HOME=/Applications/MAMP/htdocs/vufind
     
-* Add httpd-vufind.conf from VuFind's base directory into /Applications/MAMP/conf/apache/extra and modify the paths in it accordingly:
+* Add httpd-vufind.conf from VuFind's base directory into /Applications/MAMP/conf/apache/extra and modify the paths in it to correspond to where your have installed vufind:
 
         Alias /vufind /Applications/MAMP/htdocs/vufind/web
         <Directory /Applications/MAMP/htdocs/vufind/web/>
