@@ -35,7 +35,9 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
 * Insert a line to load the extra conf into /Applications/MAMP/conf/apache/httpd.conf:
  
         Include /Applications/MAMP/conf/apache/extra/httpd-vufind.conf
-    
+
+* Copy config.ini.sample to config.ini 
+
 * Done. The previous steps should allow you to successfully do the following:
     * Install VuFind
         * Start MySQL, Apache and PHP servers
