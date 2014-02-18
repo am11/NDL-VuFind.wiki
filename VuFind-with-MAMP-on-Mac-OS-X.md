@@ -24,6 +24,7 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
 
     * The first folder in the path above contains mysql related scripts
     * The second folder in the path should contain php/pear scripts you want to use
+    * You may need to add also your wget folder to path
     
 * You probably also need to set the VUFIND_HOME (change path to correspond to your vufind installation):
 
