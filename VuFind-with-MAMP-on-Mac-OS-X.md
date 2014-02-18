@@ -37,7 +37,8 @@ It's easiest to check out VuFind to /Applications/MAMP/htdocs/vufind, but the pa
         Include /Applications/MAMP/conf/apache/extra/httpd-vufind.conf
 
 * Copy config.ini.sample to config.ini. 
-    * There are also other sample ini files in the web/conf folder that need to be copied / renamed, for example prefilters.ini.sample.
+    * There are also other sample ini files in the web/conf folder that need to be copied / renamed.
+        * For example, prefilters.ini.sample.
 
 * Done. The previous steps should allow you to successfully do the following:
     * Install VuFind
