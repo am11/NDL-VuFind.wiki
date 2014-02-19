@@ -61,3 +61,33 @@ CodeSniffer can be used to report any problems in the source, including code sty
         * If JavaScript Validator outputs errors, go to Project -> Properties -> Builders and uncheck JavaScript validation
         * Any problems with build can be seen on the Problems tab
         * Check Build Automatically in Project menu so that files are checked automatically after being saved
+
+# Debugging Server Side PHP Scripts
+
+Eclipse can function as a debugger for PHP's xdebug extension enabling easy debugging of PHP code. Here are instructions for basic setup.
+
+* Install xdebug extension to PHP if it's not already available (e.g. pecl install xdebug).
+* Make sure xdebug extension is enabled and configured. Here are example settings in php.ini (from MAMP Stack on OS X):
+
+        zend_extension="/Applications/mampstack-5.4.23-0/php/lib/php/extensions/xdebug.so"
+        xdebug.remote_enable=true
+        xdebug.remote_host=localhost
+        xdebug.remote_port=9000
+        xdebug.remote_handler=dbgp
+        xdebug.remote_autostart=1
+        ;xdebug.profiler_enable=1
+        ;xdebug.profiler_output_dir=/tmp
+        
+* Configure Eclipse for xdebug (Preferences -> PHP -> Debug, see e.g. http://wiki.eclipse.org/Debugging_using_XDebug#Installation)
+* Uncheck "Break at First Line". Otherwise you'll end up in the debugger any time you load a PHP page from the local server in the browser
+* Remember to restart Apache after changing PHP settings
+* You can verify that the Xdebug extension works by entering 'php -v' on command line (it should say something like 'with Xdebug v2.2.3...')
+
+Now, to actually debug something, set a breakpoint where you wish to start. This can be easily done by doubleclicking on the vertical blue stripe to the left of the editor window. Then just load the page in the browser, and the script execution should stop at the breakpoint. Switch to Debug perspective in Eclipse (Window -> Open Perspective) to see Variables, breakpoints etc.
+
+A couple of handy keyboard commands for debugging:
+
+* F5 = Step Into - Follow execution into the function being called on the current line
+* F6 = Step Over - Execute current line without stepping into any functions being called on the line
+* F7 = Step Return - Execute the current function until it returns
+* F8 = Continue execution
