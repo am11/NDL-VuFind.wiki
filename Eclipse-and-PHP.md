@@ -30,6 +30,9 @@ To configure Eclipse and create a new workspace and project:
         * Default indentation for wrapped lines: 1
         * Default indentation for array initializers: 1
         * Uncheck Indent - Statements within 'switch' body
+    * In PHP -> Editor -> Save Actions:
+        * Check "Remove trailing whitespace"
+        * Select "All lines"
     * In JavaScript -> Code Style -> Formatter, copy the default profile to a new one and set
         * Tab policy: Spaces only
         * Indentation size: 4
