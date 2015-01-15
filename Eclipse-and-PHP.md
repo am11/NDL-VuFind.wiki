@@ -2,10 +2,10 @@
 
 To configure Eclipse and create a new workspace and project:
 
-* Install Eclipse Kepler (Standard edition would work)
+* Install Eclipse for PHP Developers from http://eclipse.org/
 * Create a new workspace somewhere (such as Documents/vufind_workspace)
 * Go to Help -> Add New Software and select Kepler repository
-* Install Programming Languages -> PHP Development Tools
+* Install Programming Languages -> PHP Development Tools (if needed)
 * Create a new project (File -> New -> Project)
 * Select PHP -> PHP Project
 * Give the project a name, such as VuFind
