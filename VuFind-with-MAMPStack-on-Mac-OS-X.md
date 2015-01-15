@@ -2,7 +2,7 @@
 
 Before starting with MAMPStack, retrieve the VuFind code to a directory of your choice. It does not need to be in the MAMPStack directory. 
 
-1. Download MAMPStack with PHP 5.3 or 5.4 from App Store or <http://bitnami.org/stack/mampstack>. If you install from App Store, it makes things easier to create a symbolic link to the Resources directory in the app:
+1. Download MAMPStack with PHP 5.4 from <http://bitnami.org/stack/mampstack> or App Store. See the caveat below before installing from App Store. If you install from App Store, it makes things easier to create a symbolic link to the Resources directory in the app:
  
         ln -s /Applications/MampStack.app/Contents/Resources/app ~/mampstack
     
