@@ -32,15 +32,19 @@ http://url/{json serialized arguments}
   "method": "getSearchResult",
   "output-format": "yaml",
   "content-type": "SoundRecording",
-  "search-group": {
+  "search-group":
+  {
     "group-association": "or",
-    "group-items": [
+    "group-items":
+    [
       {
-        "term-group": [
+        "term-group":
+        [
           {
             "search-term": "udk",
             "search-type": "Classification"
-          },{
+          },
+          {
             "search-term": "test",
             "search-type": "Title"
          }
@@ -48,7 +52,8 @@ http://url/{json serialized arguments}
         "term-association": "or"
       },
       {
-        "term-group": [
+        "term-group":
+        [
           {
             "search-term": "Ylioppilastutkintolautakunta",
             "search-type": "Author"
