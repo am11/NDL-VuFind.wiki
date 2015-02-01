@@ -16,11 +16,13 @@ http://url/{json serialized arguments}
 | method | Yes | The API method to be called.<br/> Available options are: `getContentTypes`, `getSearchTypes` `getSearchResults` and `getReadingList`.<br />Note: The value should be lowercased. |
 | output-format | Yes | The resultant output will be serialized in this format.<br/> Available options are: `json`, `xml` and `yaml` (or `yml`).<br />Note: The value should be lowercased. |
 | content-type | Yes if `getSearchResults` is called | The list of content types can be availed by calling `getContentTypes`. One of the type is required for `getSearchResults`. |
-| search-group | Yes if `getSearchResults` is called | It is a wrapper to define array of search groups. |
+| search-group | Yes if `getSearchResults` is called | It is a wrapper to define search groups and association between them. |
+| group-association | No | Each group can have logical association defined: `and`, `or`.<br />The default is `and`. |
+| parameters | No | It is an array of search groups. |
 | term-group | No | A wrapper to define array of `search-term` and `search-type` tuples. |
 | search-term | No | Term to be searched. It is an array of keyword or partial phrases. |
 | search-type | No | The default search type is *AllFields*. To get list types, call `getSearchTypes` method and set one of the available type as value. |
-| group-association | No | Each group can have logical association defined: `and`, `or`, `not`.<br />The default is `and`. |
+| term-association | No | Each `search-term` can have logical association defined: `and`, `or`, `not`.<br />The default is `and`. |
 
 # Example:
 
@@ -30,39 +32,41 @@ http://url/{json serialized arguments}
   "method": "getSearchResult",
   "output-format": "yaml",
   "content-type": "SoundRecording",
-  "search-group": [
-    {
-      "term-group": [
-        {
-          "search-term": "udk",
-          "search-type": "Classification"
-        },{
-          "search-term": "test",
-          "search-type": "Title"
-       }
-      ],
-      "group-association": "or"
-    },
-    {
-      "term-group": [
-        {
-          "search-term": "Ylioppilastutkintolautakunta",
-          "search-type": "Author"
-        }
-      ]
-    }
-  ]
+  "search-group": {
+    "group-association": "or",
+    "parameters": [
+      {
+        "term-group": [
+          {
+            "search-term": "udk",
+            "search-type": "Classification"
+          },{
+            "search-term": "test",
+            "search-type": "Title"
+         }
+        ],
+        "term-association": "or"
+      },
+      {
+        "term-group": [
+          {
+            "search-term": "Ylioppilastutkintolautakunta",
+            "search-type": "Author"
+          }
+        ]
+      }
+    ]
+  }
 }
 ```
 
 The minified JSON will look like:
 
 ```json
-{"api-key":"xxx-xxxx-xxx","method":"getSearchResult","output-format":"yaml","content-type":"SoundRecording","search-group":[{"term-group":[{"search-term":"udk","search-type":"Classification"},{"search-term":"test","search-type":"Title"}],"group-association":"or"},{"term-group":[{"search-term":"Ylioppilastutkintolautakunta","search-type":"Author"}]}]}
+{"api-key":"xxx-xxxx-xxx","method":"getSearchResult","output-format":"yaml","content-type":"SoundRecording","search-group":{"group-association":"or","parameters":[{"term-group":[{"search-term":"udk","search-type":"Classification"},{"search-term":"test","search-type":"Title"}],"term-association":"or"},{"term-group":[{"search-term":"Ylioppilastutkintolautakunta","search-type":"Author"}]}]}}
 ```
 
 The encoded URL for minified JSON will become:
 
 ```css
-http://url/%7B%22api-key%22%3A%22xxx-xxxx-xxx%22%2C%22method%22%3A%22getSearchResult%22%2C%22output-format%22%3A%22yaml%22%2C%22content-type%22%3A%22SoundRecording%22%2C%22search-group%22%3A%5B%7B%22term-group%22%3A%5B%7B%22search-term%22%3A%22udk%22%2C%22search-type%22%3A%22Classification%22%7D%2C%7B%22search-term%22%3A%22test%22%2C%22search-type%22%3A%22Title%22%7D%5D%2C%22group-association%22%3A%22or%22%7D%2C%7B%22term-group%22%3A%5B%7B%22search-term%22%3A%22Ylioppilastutkintolautakunta%22%2C%22search-type%22%3A%22Author%22%7D%5D%7D%5D%7D
-```
+http://url/%7B%22api-key%22%3A%22xxx-xxxx-xxx%22%2C%22method%22%3A%22getSearchResult%22%2C%22output-format%22%3A%22yaml%22%2C%22content-type%22%3A%22SoundRecording%22%2C%22search-group%22%3A%7B%22group-association%22%3A%22or%22%2C%22parameters%22%3A%5B%7B%22term-group%22%3A%5B%7B%22search-term%22%3A%22udk%22%2C%22search-type%22%3A%22Classification%22%7D%2C%7B%22search-term%22%3A%22test%22%2C%22search-type%22%3A%22Title%22%7D%5D%2C%22term-association%22%3A%22or%22%7D%2C%7B%22term-group%22%3A%5B%7B%22search-term%22%3A%22Ylioppilastutkintolautakunta%22%2C%22search-type%22%3A%22Author%22%7D%5D%7D%5D%7D%7D```
