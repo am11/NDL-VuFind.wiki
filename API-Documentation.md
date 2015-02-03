@@ -12,7 +12,11 @@ html
           \
            index.php
           \
-           Singleton.php
+           key_factory.php
+          \
+           singleton.php
+          \
+           singleton.php
 ```
 
 # Configuring httpd:
