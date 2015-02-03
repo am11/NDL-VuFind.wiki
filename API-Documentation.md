@@ -1,6 +1,6 @@
 Welcome to the NDL-VuFind wiki!
 
-# Location:
+# Source Location:
 We have used `web/apiscripts` directory for all API related files. Following is the structure:
 
 ```
