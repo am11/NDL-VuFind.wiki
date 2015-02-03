@@ -5,7 +5,7 @@ Welcome to the NDL-VuFind wiki!
 ## Basic format:
 
 ```css
-http://url/{json serialized arguments}
+http://url/?{json serialized arguments}
 ```
 
 ## Arguments:
@@ -74,5 +74,5 @@ The minified JSON will look like:
 The encoded URL for minified JSON will become:
 
 ```css
-http://url/%7B%22api-key%22%3A%22xxx-xxxx-xxx%22%2C%22method%22%3A%22getSearchResult%22%2C%22output-format%22%3A%22yaml%22%2C%22content-type%22%3A%22SoundRecording%22%2C%22search-group%22%3A%7B%22group-association%22%3A%22or%22%2C%22group-items%22%3A%5B%7B%22term-group%22%3A%5B%7B%22search-term%22%3A%22udk%22%2C%22search-type%22%3A%22Classification%22%7D%2C%7B%22search-term%22%3A%22test%22%2C%22search-type%22%3A%22Title%22%7D%5D%2C%22term-association%22%3A%22or%22%7D%2C%7B%22term-group%22%3A%5B%7B%22search-term%22%3A%22Ylioppilastutkintolautakunta%22%2C%22search-type%22%3A%22Author%22%7D%5D%7D%5D%7D%7D
+http://url/?%7B%22api-key%22%3A%22xxx-xxxx-xxx%22%2C%22method%22%3A%22getSearchResult%22%2C%22output-format%22%3A%22yaml%22%2C%22content-type%22%3A%22SoundRecording%22%2C%22search-group%22%3A%7B%22group-association%22%3A%22or%22%2C%22group-items%22%3A%5B%7B%22term-group%22%3A%5B%7B%22search-term%22%3A%22udk%22%2C%22search-type%22%3A%22Classification%22%7D%2C%7B%22search-term%22%3A%22test%22%2C%22search-type%22%3A%22Title%22%7D%5D%2C%22term-association%22%3A%22or%22%7D%2C%7B%22term-group%22%3A%5B%7B%22search-term%22%3A%22Ylioppilastutkintolautakunta%22%2C%22search-type%22%3A%22Author%22%7D%5D%7D%5D%7D%7D
 ```
