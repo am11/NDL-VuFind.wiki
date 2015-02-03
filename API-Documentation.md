@@ -1,5 +1,52 @@
 Welcome to the NDL-VuFind wiki!
 
+# Location:
+We have used `web/apiscripts` directory for all API related files. Following is the structure:
+
+```
+html
+  \
+   web
+     \
+      apiscripts
+          \
+           index.php
+          \
+           Singleton.php
+```
+
+# Configuring httpd:
+To configure the paths, first modify the rewrite rules. The quick way is to remove the existing rules from `httpd-vufind.config` as shown in the following diff:
+
+```diff
+--- a/httpd-vufind.conf
++++ b/httpd-vufind.conf
+@@ -22,13 +22,7 @@ Alias /vufind /usr/local/vufind/web
+     # backreferences.  This prevents encoding problems caused by special characters
+     # like & if they show up in ids.  Note that the flag doesn't work in some
+     # versions of Apache prior to 2.2.12; if you run into trouble, try upgrading.
+-    RewriteRule   ^(MyResearch)/([^/]+)/(.+)$   index.php?module=$1&action=$2&id=$3   [B,L,QSA]
+-    RewriteRule   ^(Record)/([^/]+)/(.+)$       index.php?module=$1&id=$2&action=$3   [B,L,QSA]
+-    RewriteRule   ^(Record)/(.+)$               index.php?module=$1&id=$2             [B,L,QSA]
+-    RewriteRule   ^(Collection)/([^/]+)/(.+)$   index.php?module=$1&collection=$2&action=$3   [B,L,QSA]
+-    RewriteRule   ^(Collection)/(.+)$           index.php?module=$1&collection=$2             [B,L,QSA]
+-    RewriteRule   ^(List)/(.+)$                 index.php?module=$1&id=$2             [B,L,QSA]
+-    RewriteRule   ^([^/]+)/(.+)$                index.php?module=$1&action=$2         [B,L,QSA]
++
+   </IfModule>
+```
+
+# Installing YAML extension in CentOS:
+
+```bash
+sudo su
+yum install libyaml-devel
+cp /usr/lib64/libyaml.so /usr/bin/libyaml.so
+pecl install -f yaml-1.1.1
+
+# in /etc/php.ini add extension=yaml.so  (not libyaml.so, which is weird!)
+```
+
 # URL Structure:
 
 ## Basic format:
