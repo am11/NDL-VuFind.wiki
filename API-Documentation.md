@@ -77,19 +77,19 @@ http://url/?{json serialized arguments}
 
 # Examples:
 
-## Get Search-Types list:
+### Get Search-Types list:
 
 ```json
 http://url?{"api-key":"xxx-xxxx-xxx","method":"getSearchTypes","output-format":"xml"}
 ```
 
-## Get Content-Types list:
+### Get Content-Types list:
 
 ```json
 http://url?{"api-key":"xxx-xxxx-xxx","method":"getContentTypes","output-format":"json"}
 ```
 
-## Search Results:
+### Search Results:
 
 ```json
 {
