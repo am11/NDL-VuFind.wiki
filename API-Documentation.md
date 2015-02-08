@@ -96,7 +96,7 @@ http://url?{"api-key":"xxx-xxxx-xxx","method":"getContentTypes","output-format":
   "api-key": "xxx-xxxx-xxx",
   "method": "getSearchResults",
   "output-format": "yaml",
-  "content-type": ["SoundRecording"],
+  "content-type": ["1/Sound/SoundRecording/"],
   "search-group":
   {
     "group-association": "or",
