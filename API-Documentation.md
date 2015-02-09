@@ -64,7 +64,7 @@ http://url/?{json serialized arguments}
 | Argument | Required | Description |
 | --------- | :--------: | ---------------------|
 | api-key <del><br />(or anti-forgery-token)</del> | Yes | The API key will be sent to the server for each request. <del>the first time, and the server will respond with `anti-forgery-token` intermittently.<br /> If the key or token is missing, the request will be denied. <br />If the token is sent intermittently, the subsequent requests should contain the token.</del><br />Note: This behavior is prone to change. |
-| method | Yes | The API method to be called.<br/> Available options are: `getContentTypes`, `getSearchTypes` `getSearchResults` and `getReadingList`.<br />Note: The value should be lowercased. |
+| method | Yes | The API method to be called.<br/> Available options are: `getContentTypes`, `getSearchTypes` and `getSearchResults`.<br />Note: The value should be lowercased. |
 | output-format | Yes | The resultant output will be serialized in this format.<br/> Available options are: `json`, `xml` and `yaml` (or `yml`).<br />Note: The value should be lowercased. |
 | content-type | Yes if `getSearchResults` is called | An array of content-type to search against. The list of content types can be availed by calling `getContentTypes`. One of the type is required for `getSearchResults`. |
 | search-group | Yes if `getSearchResults` is called | It is a wrapper to define search groups and association between them. |
